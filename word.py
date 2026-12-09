@@ -17,7 +17,7 @@ print("\nGuess the characters ")
 
 guesses = ''
 
-turns = 12
+turns = 10
 
 #main game 
 while turns > 0:
